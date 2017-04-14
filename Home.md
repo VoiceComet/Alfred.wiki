@@ -79,4 +79,6 @@ Add your action to the JSON Array "actions" like this:
 ]
 ```
 
+At the end, you have to add the **MyScrollUpModule.js** file in the **Alfred/scripts/modules/moduleList.js** and the **MyScrollUpModule.csm.js** file in the **Alfred/manifest.json**.
+
 Now you can say "my scroll up" or "my scrolling command" and your browser should scroll up. (if possible)
